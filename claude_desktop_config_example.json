@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "librus-janek": {
+      "url": "https://librus.twoja-domena.pl/sse?userId=janek",
+      "type": "sse"
+    },
+    "librus-kasia": {
+      "url": "https://librus.twoja-domena.pl/sse?userId=kasia",
+      "type": "sse"
+    }
+  }
+}
